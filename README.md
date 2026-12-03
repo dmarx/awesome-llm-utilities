@@ -129,4 +129,5 @@ Tooling and frameworks to support building tools that utilize LLM agents
 * https://github.com/FreedomIntelligence/ReasoningNLP
 * https://github.com/Hannibal046/Awesome-LLM
 * https://github.com/GT-RIPL/Awesome-LLM-Robotics
+* https://github.com/fendouai/awesome-embodied-ai
 * https://github.com/RUCAIBox/LLMSurvey
